@@ -88,5 +88,5 @@ fi
 %{_libdir}/pkgconfig/INIReader.pc
 
 %changelog
-* Sat Dec 12 2026 Packager <packager@example.org> - 63-1
+* Sat Dec 12 2026 Packager <kan-ibal@users.noreply.github.com> - r63.1
 - Initial Sailfish OS package for inih r63 (armv7hl and aarch64)
